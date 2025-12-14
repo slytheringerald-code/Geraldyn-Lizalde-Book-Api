@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Gabriel García Márquez",
+    "nationality": "Colombian"
+  },
+  {
+    "id": "2",
+    "name": "J.K. Rowling",
+    "nationality": "British"
+  },
+  {
+    "id": "cb727cf2-85ff-4024-bde0-70187f18e556",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  },
+  {
+    "id": "0330c636-09b9-4cd4-ad62-6d653e1ca45c",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  },
+  {
+    "id": "78719f5f-3b9c-4175-b3a3-ddab40ce29e7",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  },
+  {
+    "id": "e840e29a-78f6-4f3e-b6b7-cc2babf145b5",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  },
+  {
+    "id": "1a7f425e-edd9-4ca4-8f4e-2c717d2957b3",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  },
+  {
+    "id": "b01a1ae8-479b-4a85-9196-3fea28bb3408",
+    "name": "Verification Author",
+    "nationality": "TestLand"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Penguin Random House",
+    "country": "USA"
+  },
+  {
+    "id": "2",
+    "name": "Editorial Planeta",
+    "country": "Spain"
+  },
+  {
+    "id": "d6b5828e-f9c8-4dc4-a2ed-fbec48722018",
+    "name": "Verification Pub",
+    "country": "TestCountry"
+  },
+  {
+    "id": "75593267-73f4-4a45-bdc6-ddb64a8a8ebe",
+    "name": "Verification Pub",
+    "country": "TestCountry"
+  }
+]

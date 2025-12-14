@@ -1,0 +1,34 @@
+[
+  {
+    "id": "3016b68c-0495-48e8-b686-34db19ead8e1",
+    "title": "Test Book",
+    "author": "Test Author",
+    "year": 2024,
+    "genre": "Testing",
+    "createdAt": "2025-12-07T23:21:50.188Z"
+  },
+  {
+    "id": "b0ffef86-41e7-4178-859e-3f992d50b069",
+    "title": "TCP Integration Book",
+    "author": "Automated Tester",
+    "year": 2025,
+    "genre": "Integration Test",
+    "createdAt": "2025-12-07T23:35:16.764Z"
+  },
+  {
+    "id": "1c225fb8-6ea2-45d1-827a-95f2d7f37ca9",
+    "title": "Test Book",
+    "author": "Test Author",
+    "year": 2024,
+    "genre": "Testing",
+    "createdAt": "2025-12-11T23:23:46.195Z"
+  },
+  {
+    "id": "026b8606-ad35-4585-bf19-c68bc70381df",
+    "title": "Test Book",
+    "author": "Test Author",
+    "year": 2024,
+    "genre": "Testing",
+    "createdAt": "2025-12-11T23:25:37.738Z"
+  }
+]
